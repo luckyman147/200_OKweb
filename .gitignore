@@ -1,0 +1,8 @@
+public/downloads/*.exe
+public/downloads/*.blockmap
+node_modules/
+dist/
+.env
+.env.*
+.vercel/
+.netlify/

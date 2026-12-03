@@ -1,0 +1,34 @@
+:root {
+  --ground: #ffffff;
+  --surface: #f7f9fc;
+  --sunk: #e2e8f1;
+  --ink: #172033;
+  --mute: #566379;
+  --rule: #e1e6ee;
+  --rule-strong: #c5cedb;
+  --accent: #0a8a83;
+  --accent-hover: #07706a;
+  --accent-soft: #ddf3f1;
+  --ok: #1a7a4c;
+  --ok-soft: #e0f2e9;
+  --term: #101c2e;
+  --term-ink: #d6e0ee;
+  --r-ctl: 12px;
+  --r-panel: 20px;
+  --r-tag: 8px;
+  --shadow: 0 1px 2px #17203310, 0 12px 32px #17203314;
+  --sans: "Montserrat", system-ui, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 15px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
